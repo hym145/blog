@@ -1,4 +1,4 @@
 User-agent: *
 Disallow: /_astro/
 
-Sitemap: https://duanzanjiu.github.io/blog/sitemap-index.xml
+Sitemap: https://hym145.github.io/blog/sitemap-index.xml

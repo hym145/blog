@@ -6,7 +6,7 @@
 
 ## 博客示范
 
-- **URL**: https://duanzanjiu.github.io/blog/blog/posts/guide/
+- **URL**: https://hym145.github.io/blog/blog/posts/guide/
 - **Published**: 2026-11-08
 - **Category**: Guides
 - **Tags**: Shirone, Guide, Markdown, M3E, Blogging
